@@ -18,7 +18,7 @@ Store = {
                 createdAt:
                 updatedAt:
             }
-        }
+        },
         activeSpot: {
             id:
             ownerId:
