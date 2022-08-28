@@ -57,7 +57,7 @@ Store = {
             username:
             email:
         }
-    }
+    },
     reviews: {
         reviews: {
             review1: {
