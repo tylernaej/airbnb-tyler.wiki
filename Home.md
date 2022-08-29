@@ -5,7 +5,7 @@
 ## Technologies used:
 
 
-<img src="https://img.shields.io/badge/BadgeText-ColourCode?logo=SimpleIconName&logoColor=ColorName&style=ShieldStyle" />
+<img alt="JavaScript" src="https://img.shields.io/badge/BadgeText-ColourCode?logo=SimpleIconName&logoColor=ColorName&style=ShieldStyle" />
 * Express.JS
 * JSX
 * HTML5
