@@ -18,3 +18,9 @@
 * React Router
 * Heroku
 
+***
+
+## Run Locally:
+
+From the root/backend directory, npm start to run the backend server. From the root/frontend directory, npm start to run the frontend server. Navigate to [localhost:3000](localhost:3000) in your browser. 
+
